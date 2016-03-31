@@ -1,3 +1,4 @@
+This work is based on previous owrk done by Lucas Martinelli and Pvael Tyslacki on map-trends. 
 Welcome to the Trending-Places-in-OpenStreetMap wiki!
 
 ###What is a Trending place?
