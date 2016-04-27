@@ -1,15 +1,17 @@
-Title(s):
+Title candidates(s):
 
-1. Trending places on 10th April, 2016 showing the increase in the number of views in CartoDB
+1. Trending places on OpenStreetMap
 1. Graphs of top 10 trending places on 10th April, 2016
 1. Twitter bot tweeting about the trending OSM places
- 
-Subtitle: -
+
+Title: Trending Places in OpenStreetMap
+
+Subtitle: Log analysis 10th April, 2016 
 
 Images:
 
 * Two Images/pictures/screenshots ca. 1000px x 600px or better.
-* Image text 1: ...
+* Image text 1: showing the increase in the number of views in CartoDB
 * Image text 2: ...
 
 Text: 
