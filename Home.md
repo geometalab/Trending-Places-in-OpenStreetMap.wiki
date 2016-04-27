@@ -1,1 +1,1 @@
-Welcome to the Trending-Places-in-OpenStreetMap wiki!
+Welcome to the Trending-Places-in-OpenStreetMap wiki! Look at right sidebar for more pages.
