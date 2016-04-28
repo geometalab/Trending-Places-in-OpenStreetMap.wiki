@@ -18,7 +18,7 @@ Text:
 
 This is a project to find extraordinary activity on the main web map site (‘slippy map’) of OpenStreetMap (OSM). This activity can indicate a news or an event in a region. The slippy map consists of map tiles at different zoom levels. The delivery of these tiles are logged, anonymized and published with two day's delay. 
 
-The algorithm takes this as input and aggregates all views within a zoom level range (e.g. 12 down to 19). This is compared to an interpolated value (z-score) of 7 days before. A hike is detected by the increase of the z-score which is relative value which prevents popular places from emerging as ‘trending’.
+The algorithm takes this as input and aggregates all views within a zoom level range (e.g. 12 down to 19). This is compared to an interpolated value (z-score) of 7 days before. A hike is detected by the increase of the z-score which is a relative value which prevents popular places from emerging as ‘trending’.
 
 A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before, the tile coordinates are reverse geocoded in order to get geographic names.
 
