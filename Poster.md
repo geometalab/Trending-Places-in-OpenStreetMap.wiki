@@ -26,7 +26,7 @@ Geometa Lab at Institute for Software
 
 www.hsr.ch/geometalab 
 
-Many thanks to .....,Lucas Martinelli, Pavel Tyslacki and Joost Schouppe.
+Many thanks to Matt Amos,Lucas Martinelli, Pavel Tyslacki and Joost Schouppe.
 
 ---
 
