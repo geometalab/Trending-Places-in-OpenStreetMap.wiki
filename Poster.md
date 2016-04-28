@@ -16,17 +16,18 @@ Images:
 
 Text: 
 
-Trending places aka OSM place trends, inspired by Google Trends, is an analysis of the views on the OSM tiles which could help us determine the trends in views of these places i.e. which places are gaining popularity due a hike in views and try to link them with the latest news around that region. 
+This is a project to find extraordinary activity on the main web map site (‘slippy map’) of OpenStreetMap (OSM). This activity can indicate a news or an event in a region. The slippy map consists of map tiles at different zoom levels. The delivery of these tiles are logged, anonymized and published with two day's delay. 
 
-Places that have unusually higher views than their normal views, implying that places like tourist hot spots are not trending unless there is an increase in the number of views from the average. 
+The algorithm takes this as input and aggregates all views within a zoom level range (e.g. 12 down to 19). This is compared to an interpolated value (z-score) of 7 days before. A hike is detected by the increase of the z-score which is relative value which prevents popular places from emerging as ‘trending’.
 
-If you want to find out what’s trending now or if you have an explanation for the trending places , follow our twitter bot @trending_places!”
+A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before, the tile coordinates are reverse geocoded in order to get geographic names.
+
+Get daily updates and follow our Twitter bot @trending_places!
 
 Geometa Lab at Institute for Software 
 
 www.hsr.ch/geometalab 
 
-Many thanks to Matt Amos,Lucas Martinelli, Pavel Tyslacki and Joost Schouppe.
+Contributors: Matt Amos, Lukas Martinelli, Pavel Tyslacki and Joost Schouppe.
 
 ---
-
