@@ -1,18 +1,17 @@
 Title candidates(s):
 
 1. Trending places on OpenStreetMap
-1. Graphs of top 10 trending places on 10th April, 2016
 1. Twitter bot tweeting about the trending OSM places
 
 Title: Trending Places in OpenStreetMap
 
-Subtitle: Log analysis 10th April, 2016 
+Subtitle: A log analysis project with a Twitter bot (10th April, 2016) 
 
 Images:
 
 * Two Images/pictures/screenshots ca. 1000px x 600px or better.
-* Image text 1: Trending places showing the increase in the number of views in CartoDB.
-* Image text 2: Twitter bot status update with graphical representation of place views.
+* Image text 1: Trending places showing the increase in the number of views on a web map (CartoDB).
+* Image text 2: Twitter bot status update with a chart of absolute values of views and place names orderd by z-score.
 
 Text: 
 
