@@ -19,7 +19,7 @@ The goal of ‘Trending Places on Open Street Map’ is to find unusual activity
 
 The algorithm takes these views as input and sums all the views for a place at different zoom levels. This is then compared to the views of the place over 7 previous days. A hike in views is detected by the means of a z-score, a relative value, preventing popular places to emerge as ‘trending’.  
 
-A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before, the tile coordinates are reverse geocoded in order to get geographic names.  
+A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before this, the tile coordinates are reverse geocoded in order to get geographic names.  
 
 Get daily updates and follow our Twitter bot @trending_places!
 
