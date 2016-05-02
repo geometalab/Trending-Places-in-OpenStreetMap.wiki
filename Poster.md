@@ -15,13 +15,14 @@ Images:
 
 Text: 
 
-This is a project to find extraordinary activity on the main web map site (‘slippy map’) of OpenStreetMap (OSM). This activity can indicate a news or an event in a region. The slippy map consists of map tiles at different zoom levels. The delivery of these tiles are logged, anonymized and published with two day's delay. 
+The goal of ‘Trending Places on Open Street Map’ is to find unusual activity on the main web map site (‘slippy map’) of OpenStreetMap (OSM) by examining the views for a particular place. This activity may be indicative of a popular news or event in that region. The slippy map consists of tiles of a map at different zoom levels. The total views for each of these tiles are logged, anonymized and published with two day's delay.  
 
-The algorithm takes this as input and aggregates all views within a zoom level range (e.g. 12 down to 19). This is compared to an interpolated value (z-score) of 7 days before. A hike is detected by the increase of the z-score which is a relative value which prevents popular places from emerging as ‘trending’.
+The algorithm takes these views as input and sums all the views for a place at different zoom levels. This is then compared to the views of the place over 7 previous days. A hike in views is detected by the means of a z-score, a relative value, preventing popular places to emerge as ‘trending’.  
 
-A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before, the tile coordinates are reverse geocoded in order to get geographic names.
+A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before, the tile coordinates are reverse geocoded in order to get geographic names.  
 
 Get daily updates and follow our Twitter bot @trending_places!
+
 
 Geometa Lab at Institute for Software 
 
