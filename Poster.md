@@ -1,6 +1,7 @@
 Title: **Trending Places in OpenStreetMap**
 
 Title candidates(s):
+
 1. Trending places on OpenStreetMap
 1. Twitter bot tweeting about the trending OSM places
 
