@@ -8,8 +8,8 @@ Title candidates(s):
 Subtitle: _A log analysis project with a Twitter bot_ 
 
 Images (2 Images/pictures/screenshots ca. 1000px x 600px or better):
-* Image text 1: Trending places showing the increase in the number of views on a web map as of 10th April, 2016 (map source: CartoDB).
-* Image text 2: Twitter bot status update with a chart of top ten places (ordered by absolute values of views) and of place names (orderd by z-score).
+* Image text 1: Trending places showing the hikes in number of views on main web map of OpenStreetMap at April, 10th 2016 (Map by CartoDB).
+* Image text 2: Twitter bot status update with a listing of top 10 place names (orderd by T-score) and a 2D chart (re-ordered by absolute number of views) .
 
 Text: 
 
