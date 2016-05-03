@@ -5,23 +5,23 @@ Title candidates(s):
 
 Title: Trending Places in OpenStreetMap
 
-Subtitle: A log analysis project with a Twitter bot (10th April, 2016) 
+Subtitle: A log analysis project with a Twitter bot 
 
 Images:
 
 * Two Images/pictures/screenshots ca. 1000px x 600px or better.
-* Image text 1: Trending places showing the increase in the number of views on a web map (CartoDB).
-* Image text 2: Twitter bot status update with a chart of absolute values of views and place names orderd by z-score.
+* Image text 1: Trending places showing the increase in the number of views on a web map as of 10th April, 2016 (map source: CartoDB).
+* Image text 2: Twitter bot status update with a chart of top ten places (ordered by absolute values of views) and of place names (orderd by z-score).
 
 Text: 
 
-The goal of ‘Trending Places on Open Street Map’ is to find unusual activity on the main web map site (‘slippy map’) of OpenStreetMap (OSM) by examining the views for a particular place. This activity may be indicative of a popular news or event in that region. The slippy map consists of tiles of a map at different zoom levels. The total views for each of these tiles are logged, anonymized and published with two day's delay.  
+The goal of ‘Trending Places on Open Street Map’ is to find unusual activity on the main web map site (‘slippy map’) of OpenStreetMap (OSM) by examining the views for a particular place. This activity may be indicative of a popular news or event in that region. The slippy map consists of tiles of a map at different zoom levels. The total views for each of these tiles are logged, anonymized and published with a delay of two days.  
 
-The algorithm takes these views as input and sums all the views for a place at different zoom levels. This is then compared to the views of the place over 7 previous days. A hike in views is detected by the means of a z-score, a relative value, preventing popular places to emerge as ‘trending’.  
+The algorithm takes this log as input and sums up all the views for a tile at zoom levels 14 to 19. This is then compared to the view aggregations over six previous days. A hike in views is detected by a simple statistical value called z-score (standard deviation above mean) which prevents popular places to emerge as ‘trending’.  
 
 A twitter bot tweets once a day about the top 10 trending places worldwide with a chart. Before this, the tile coordinates are reverse geocoded in order to get geographic names.  
 
-Get daily updates and follow our Twitter bot @trending_places!
+Get daily updates and follow the Twitter bot @trending_places!
 
 
 Geometa Lab at Institute for Software 
