@@ -1,9 +1,8 @@
-Title candidates(s):
+Title: **Trending Places in OpenStreetMap**
 
+Title candidates(s):
 1. Trending places on OpenStreetMap
 1. Twitter bot tweeting about the trending OSM places
-
-Title: **Trending Places in OpenStreetMap**
 
 Subtitle: _A log analysis project with a Twitter bot_ 
 
@@ -26,6 +25,4 @@ Geometa Lab at Institute for Software
 
 www.hsr.ch/geometalab 
 
-Contributors: Matt Amos, Lukas Martinelli, Pavel Tyslacki and Joost Schouppe.
-
----
+Contributors: Matt Amos, Lukas Martinelli, Pavel Tyslacki and Joost Schouppe
