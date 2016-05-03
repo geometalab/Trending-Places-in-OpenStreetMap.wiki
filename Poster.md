@@ -7,9 +7,7 @@ Title: Trending Places in OpenStreetMap
 
 Subtitle: A log analysis project with a Twitter bot 
 
-Images:
-
-* Two Images/pictures/screenshots ca. 1000px x 600px or better.
+Images (2 Images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1: Trending places showing the increase in the number of views on a web map as of 10th April, 2016 (map source: CartoDB).
 * Image text 2: Twitter bot status update with a chart of top ten places (ordered by absolute values of views) and of place names (orderd by z-score).
 
