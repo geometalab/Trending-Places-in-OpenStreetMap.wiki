@@ -3,9 +3,9 @@ Title candidates(s):
 1. Trending places on OpenStreetMap
 1. Twitter bot tweeting about the trending OSM places
 
-Title: Trending Places in OpenStreetMap
+Title: **Trending Places in OpenStreetMap**
 
-Subtitle: A log analysis project with a Twitter bot 
+Subtitle: _A log analysis project with a Twitter bot_ 
 
 Images (2 Images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1: Trending places showing the increase in the number of views on a web map as of 10th April, 2016 (map source: CartoDB).
