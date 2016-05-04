@@ -2,9 +2,6 @@ Title: **Trending Places in OpenStreetMap**
 
 Title candidates(s):
 
-1. Trending places on OpenStreetMap
-1. Twitter bot tweeting about the trending OSM places
-
 Subtitle: _A big data project with a Twitter bot_ 
 
 Images (2 Images/pictures/screenshots ca. 1000px x 600px or better):
