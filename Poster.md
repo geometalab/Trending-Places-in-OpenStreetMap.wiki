@@ -9,7 +9,7 @@ Subtitle: _A big data project with a Twitter bot_
 
 Images (2 Images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1: Showing trending places on main web map of OpenStreetMap at April, 10th 2016 (map by CartoDB).
-* Image text 2: Twitter bot status update with top 10 place names orderd by T-score and a 2D chart showing the hikes.
+* Image text 2: Twitter bot status update with top 10 place names ordered by T-score and with a 2D chart attached showing absolute no. of views of previous 7 days.
 
 Text: 
 
