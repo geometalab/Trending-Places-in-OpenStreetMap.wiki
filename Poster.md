@@ -19,7 +19,7 @@ This log is then taken as input by our system. First, all views from zoom level 
 
 A twitter bot tweets once a day about the top 10 trending places worldwide with a 2D chart showing the absolute number of views of the same places. Before this, the tile coordinates are reverse geocoded in order to get geographic names.  
 
-Get daily updates and follow the Twitter bot @trending_places!
+Follow the Twitter bot @trending_places!
 
 Geometa Lab at Institute for Software 
 
