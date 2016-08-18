@@ -1,1 +1,1 @@
-This is the Trending-Places-in-OpenStreetMap wiki where we maintain ideas! Look at right sidebar for more pages and at the [Homepage](http://geometalab.github.io/Trending-Places-in-OpenStreetMap). 
+This is the Trending-Places-in-OpenStreetMap wiki where we maintain plans, notes and ideas! Look at right sidebar for more pages, at the issues above and at the [Homepage](http://geometalab.github.io/Trending-Places-in-OpenStreetMap). 
